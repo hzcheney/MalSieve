@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Results and logs
+results_drift/
+cache/
+*.log
+
+# Data (too large for git)
+*.npz
