@@ -1,12 +1,12 @@
 # MalSieve
 
-A data-centric framework serving as the standard, best-practice pipeline for scalable graph-based malware analysis. MalSieve systematically reduces graph size by learning **task-aware node retention masks**, acting as a universal pre-processor that preserves semantic equivalence. This significantly lowers the barrier for training Graph Neural Networks (GNNs) and facilitates efficient analysis on large-scale security datasets.
+A research implementation for studying graph compaction in longitudinal graph-based malware detection. MalSieve provides task-aware node scoring and evaluation utilities for testing how graph reduction interacts with ranking, low-false-positive-rate separability, and decisions made at a frozen source-calibrated threshold.
 
-Evaluation on the [HiGraph](https://huggingface.co/datasets/hzcheney/Hi-Graph) benchmark confirms our pipeline reduces computational overhead by **99%** without sacrificing detection performance, establishing a new baseline for scalable graph learning.
+The experiments use preprocessed graph features derived from the HiGraph release. Graph feature archives are not redistributed in this repository.
 
 ## Prerequisites
 
-1.  **Download** preprocessed features from [Hugging Face](https://huggingface.co/datasets/hzcheney/Hi-Graph/tree/main/processed_features).
+1.  **Obtain** the preprocessed graph features derived from the HiGraph release through the anonymized artifact package accompanying the paper.
 2.  **Extract** the downloaded `.tar` files. You can use the following parallel command (replace `/scratch/$USER/npz_data` with your target directory and `/scratch/$USER/npz_shards/*.tar` with your download path):
 
     ```bash
